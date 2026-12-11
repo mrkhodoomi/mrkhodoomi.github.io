@@ -4,17 +4,17 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Activities | Mohammad Reza Khodoomi</title>
-  <meta name="description" content="Research visits, work experience, teaching, talks and service, including my 2026 visit to the University of Exeter.">
+  <meta name="description" content="Data science and operations research at UBC Okanagan, a research visit to Exeter, teaching, professional experience, talks and academic service.">
   <link rel="canonical" href="https://mrkhodoomi.github.io/portfolio/">
   <meta property="og:title" content="Activities | Mohammad Reza Khodoomi">
-  <meta property="og:description" content="Research visits, work experience, teaching, talks and service, including my 2026 visit to the University of Exeter.">
+  <meta property="og:description" content="Data science and operations research at UBC Okanagan, a research visit to Exeter, teaching, professional experience, talks and academic service.">
   <meta property="og:url" content="https://mrkhodoomi.github.io/portfolio/">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://engineering.ok.ubc.ca/wp-content/uploads/sites/91/2026/09/Mohammad-Reza-Khodoomi-1024x1024-1.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#faf9f5">
   <link rel="icon" href="/favicon.ico">
-  <link rel="stylesheet" href="/academic.css">
+  <link rel="stylesheet" href="/academic.css?v=2">
   
 
   <style>
@@ -100,7 +100,7 @@
           <p class="overline">June–August 2026 <span>Exeter, UK</span></p>
           <h2>University of Exeter</h2>
           <p class="work-role">Visiting Researcher</p>
-          <p>How can rural communities keep electricity and internet services running during an outage? I spent 12 weeks at Exeter studying how households can share renewable power and battery storage. A Mitacs Globalink Research Award supported my visit.</p>
+          <p>During a 12-week visit supported by a Mitacs Globalink Research Award, I built an optimization model to study how rural households could share power and keep internet access during outages. I tested how those decisions change with renewable generation and demand.</p>
           <a class="text-link" href="/projects/#related">Explore the research <svg class="icon right" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
         </div>
       </article>
@@ -113,7 +113,7 @@
           <p class="overline">2023–present <span>Kelowna, Canada</span></p>
           <h2>University of British Columbia Okanagan</h2>
           <p class="work-role">Research and Teaching Assistant</p>
-          <p>I develop optimization models for energy systems and supply chains. In the classroom, I lead tutorials and labs in engineering and management. I also mentor students as they turn research questions into models and Python experiments.</p>
+          <p>I build Python workflows to prepare data, train machine learning models and test their predictions on new observations. I also lead engineering and management tutorials and mentor students in Python and mathematical modelling.</p>
           <a class="text-link" href="#teaching">Teaching and mentoring <svg class="icon right" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
         </div>
       </article>
@@ -126,7 +126,7 @@
           <p class="overline">2021–2022 <span>Tehran, Iran</span></p>
           <h2>Iran University of Science and Technology</h2>
           <p class="work-role">Graduate Researcher</p>
-          <p>During my master’s in industrial engineering, I studied how neighbours can trade electricity and share battery storage when neither demand nor renewable generation is certain.</p>
+          <p>For my master’s thesis, I used robust optimization to model uncertain electricity demand and renewable generation. I studied how neighbours could share battery storage and negotiate prices for surplus power.</p>
           <a class="text-link" href="/phd/#masters">Master’s thesis <svg class="icon right" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
         </div>
       </article>
@@ -139,7 +139,7 @@
           <p class="overline">2020–2021 <span>Tehran, Iran</span></p>
           <h2>Daily Market</h2>
           <p class="work-role">Supply Chain Planner</p>
-          <p>I analysed sales across a network of stores, tracked inventory and planned replenishment orders to keep products on the shelves.</p>
+          <p>I analysed sales trends and inventory records across a network of stores to decide which products to reorder and in what quantities.</p>
           
         </div>
       </article>
@@ -257,8 +257,21 @@
     <div class="wrap foot">
       <div><strong>Mohammad Reza Khodoomi</strong><br>UBC Okanagan · Kelowna, BC, Canada</div>
       <div><a href="mailto:mohammadreza.khodoomi@ubc.ca">mohammadreza.khodoomi@ubc.ca</a><br><a href="https://scholar.google.com/citations?user=bnqJUaAAAAAJ&amp;hl=en">Google Scholar</a> · <a href="https://orcid.org/0000-0002-7362-5162">ORCID</a> · <a href="https://www.linkedin.com/in/khodoomi/">LinkedIn</a></div>
-      <a class="back" href="#top">Back to top ↑</a>
+      <a class="back" href="#top" title="Back to top" aria-label="Back to top">
+        <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 17V3M4 9l6-6 6 6"/></svg>
+      </a>
     </div>
   </footer>
+  <script>
+    (() => {
+      const topLink = document.querySelector('.back');
+      function syncTopLink() {
+        topLink.hidden = window.scrollY < Math.min(360, window.innerHeight * 0.6);
+      }
+      syncTopLink();
+      window.addEventListener('scroll', syncTopLink, {passive:true});
+      window.addEventListener('pageshow', syncTopLink);
+    })();
+  </script>
 </body>
 </html>

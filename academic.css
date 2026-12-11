@@ -205,3 +205,29 @@ footer { background:var(--ink); color:#c6d6d5 }
   .paper,.entry,.tile { break-inside:avoid }
   .intro,.section,.block,.about { padding-block:14pt }
 }
+
+/* Small visible arrow with a larger tap target. */
+.foot .back {
+  position:fixed; right:max(16px,env(safe-area-inset-right));
+  bottom:calc(16px + env(safe-area-inset-bottom)); z-index:10;
+  width:32px; height:32px; border-radius:50%; display:grid; place-items:center;
+  background:var(--accent); color:white; border:1px solid #ffffffab;
+  box-shadow:0 2px 8px #0c273829;
+}
+.foot .back::after { content:""; position:absolute; inset:-6px }
+.foot .back:hover,.foot .back:focus-visible { background:var(--ink) }
+.foot .back svg { width:16px; height:16px }
+body:has(dialog[open]) .back { display:none }
+@media(max-width:760px) {
+  .foot .back { width:29px; height:29px; right:8px; bottom:calc(12px + env(safe-area-inset-bottom)) }
+  .foot .back::after { inset:-8px }
+  .bio-copy .eyebrow { font-size:clamp(.59rem,2.6vw,.69rem); letter-spacing:.08em; gap:7px }
+  .bio-copy .eyebrow::before { width:15px }
+}
+@media print { .foot .back { display:none } }
+.methods { margin-top:20px }
+.methods summary { cursor:pointer; font-size:.96rem; color:var(--accent); font-weight:600 }
+.methods summary:hover { text-decoration:underline; text-underline-offset:4px }
+.methods p { line-height:1.55; font-size:1rem }
+.methods[open] { border-left:2px solid var(--accent); padding-left:18px }
+#project-links a { padding-block:3px }
