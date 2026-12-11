@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Activities | Mohammad Reza Khodoomi</title>
-  <meta name="description" content="Academic service, talks, teaching, awards, mentorship and professional experience of Mohammad Reza Khodoomi.">
+  <meta name="description" content="Research visits, work experience, teaching, talks and service, including my 2026 visit to the University of Exeter.">
   <link rel="canonical" href="https://mrkhodoomi.github.io/portfolio/">
   <meta property="og:title" content="Activities | Mohammad Reza Khodoomi">
-  <meta property="og:description" content="Academic service, talks, teaching, awards, mentorship and professional experience of Mohammad Reza Khodoomi.">
+  <meta property="og:description" content="Research visits, work experience, teaching, talks and service, including my 2026 visit to the University of Exeter.">
   <meta property="og:url" content="https://mrkhodoomi.github.io/portfolio/">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://engineering.ok.ubc.ca/wp-content/uploads/sites/91/2026/09/Mohammad-Reza-Khodoomi-1024x1024-1.jpg">
@@ -16,6 +16,54 @@
   <link rel="icon" href="/favicon.ico">
   <link rel="stylesheet" href="/academic.css">
   
+
+  <style>
+    .intro { padding:44px 0 36px }
+    .intro .jumps { margin-top:19px }
+    .work-row { display:grid; grid-template-columns:35% 1fr; gap:6%; align-items:center; padding:38px 0; border-top:1px solid var(--line) }
+    .work-row:first-child { grid-template-columns:47% 1fr; gap:5%; background:var(--wash); border:0; border-radius:10px; padding:clamp(22px,2.55vw,34px); margin-bottom:8px }
+    .work-row:nth-child(2) { border:0 }
+    .work-row:last-child { padding-bottom:54px }
+    .work-row .overline { display:flex; flex-wrap:wrap; gap:3px 13px; color:var(--accent); margin-bottom:12px; letter-spacing:.09em; font-size:.76rem; font-variant-numeric:tabular-nums }
+    .work-row .overline span { font-weight:500; text-transform:none; letter-spacing:0; color:var(--muted); font-size:.88rem; line-height:1.32 }
+    .work-row .overline span::before { content:""; display:inline-block; width:5px; height:5px; margin:0 11px .18em 0; border-radius:50%; background:var(--clay) }
+    .work-row h2 { font-size:clamp(1.9rem,2.8vw,2.42rem); line-height:1.14 }
+    .work-row:first-child h2 { font-size:clamp(2.2rem,3.5vw,2.95rem) }
+    .work-row .work-role { font-size:1.08rem; font-weight:600; color:var(--accent); margin:6px 0 12px; line-height:1.4 }
+    .work-role+p { margin:0; max-width:61ch }
+    .work-row .text-link { margin-top:16px }
+    .work-image { display:block; position:relative; cursor:zoom-in; border-radius:8px; background:#d9e6e0 }
+    .work-image img { width:100%; height:auto; border-radius:inherit }
+    .work-image svg { position:absolute; right:12px; bottom:12px; padding:8px; width:34px; height:34px; background:#102f37cf; border-radius:50%; color:#fff }
+    .work-image:is(:hover,:focus-visible) svg { background:var(--accent) }
+    #viewer { background:#10282e; color:white; border:0; border-radius:10px; padding:0; max-width:95vw; max-height:96vh; max-height:96dvh; width:fit-content }
+    #viewer::backdrop { background:rgb(5 20 25 / .87) }
+    body:has(#viewer[open]) { overflow:hidden }
+    #viewer img { width:auto; height:auto; max-height:calc(94vh - 122px); max-height:calc(94dvh - 122px); max-width:94vw; margin:auto; object-fit:contain }
+    #viewer .viewer-bar { display:flex; align-items:center; gap:6px; padding:10px 12px }
+    #viewer button { border:1px solid #829899; background:none; color:white; min-height:44px; min-width:44px; padding:0 10px; border-radius:6px; line-height:1; font-size:1.3rem }
+    #viewer button:hover { background:#286357 }
+    #viewer button:focus-visible { outline-color:white; outline-offset:2px }
+    #viewer-status { margin-right:auto; font-size:.98rem; line-height:1.35; padding-right:8px; max-width:45ch }
+    @media(max-width:900px) {
+      .work-row,.work-row:first-child { grid-template-columns:41% 1fr; gap:4% }
+      .work-row p { font-size:1rem }
+    }
+    @media(max-width:760px) {
+      .intro { padding:30px 0 25px }
+      .intro .jumps { gap:7px 16px }
+      .intro .jumps a { font-size:.89rem }
+      .work-row,.work-row:first-child { grid-template-columns:1fr; gap:19px; padding:28px 0 }
+      .work-row:first-child { padding:17px 17px 23px; margin:0 }
+      .work-row h2,.work-row:first-child h2 { font-size:1.95rem }
+      .work-row .overline { margin-bottom:9px; font-size:.71rem; gap:3px 9px }
+      .work-row .overline span { font-size:.81rem }
+      .work-row .work-role { margin-bottom:9px; font-size:1.03rem }
+      #viewer .viewer-bar { flex-wrap:wrap; justify-content:center }
+      #viewer-status { flex-basis:100%; max-width:none; text-align:center; font-size:.91rem; padding:0 0 6px }
+    }
+    @media print { .work-row { break-inside:avoid } .work-image svg,#viewer { display:none } }
+  </style>
 </head>
 <body id="top">
   <a class="skip" href="#main">Skip to content</a>
@@ -37,29 +85,173 @@
   </header>
   <main id="main">
     <div class="wrap intro">
-      <p class="eyebrow">Academic life</p>
+      <p class="eyebrow">Research, teaching and industry</p>
       <h1>Activities</h1>
       
-      <nav class="jumps" aria-label="On this page"><a href="#awards">Awards and recognition</a><a href="#talks">Talks and posters</a><a href="#teaching">Teaching and mentoring</a><a href="#service">Academic service</a><a href="#industry">Industry experience</a></nav>
-    </div>    <section class="wrap block" id="awards"><h2>Awards and recognition</h2><div>      <div class="entry"><div class="when">2027</div><div><h3>Friedman Award for Scholars in Health</h3><p>Supports a planned research visit to Université de Montréal with Dr. Margarida Carvalho.</p></div></div>
+      <nav class="jumps" aria-label="On this page"><a href="#experience">Work experience</a><a href="#awards">Awards and recognition</a><a href="#talks">Talks and posters</a><a href="#teaching">Teaching and mentoring</a><a href="#service">Academic service</a></nav>
+    </div>
+    <section class="wrap" id="experience" aria-label="Work experience">
+      <article class="work-row" id="exeter">
+        <a href="/exeter-2026.svg" class="work-image" aria-label="Enlarge photograph of University of Exeter">
+          <img width="1280" height="960" src="/exeter-2026.svg" fetchpriority="high" decoding="async" alt="Mohammad Reza Khodoomi beside the University of Exeter sign on campus.">
+          <svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6-6 6m-4 10H4v-6m0 6 6-6"/></svg>
+        </a>
+        <div>
+          <p class="overline">June–August 2026 <span>Exeter, UK</span></p>
+          <h2>University of Exeter</h2>
+          <p class="work-role">Visiting Researcher</p>
+          <p>How can rural communities keep electricity and internet services running during an outage? I spent 12 weeks at Exeter studying how households can share renewable power and battery storage. A Mitacs Globalink Research Award supported my visit.</p>
+          <a class="text-link" href="/projects/#related">Explore the research <svg class="icon right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+        </div>
+      </article>
+      <article class="work-row" id="ubc">
+        <a href="/files/IMG_0030.JPG" class="work-image" aria-label="Enlarge photograph of University of British Columbia Okanagan">
+          <img width="1080" height="809" src="/files/IMG_0030.JPG" loading="lazy" decoding="async" alt="Mohammad at the University of British Columbia campus sign in Kelowna.">
+          <svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6-6 6m-4 10H4v-6m0 6 6-6"/></svg>
+        </a>
+        <div>
+          <p class="overline">2023–present <span>Kelowna, Canada</span></p>
+          <h2>University of British Columbia Okanagan</h2>
+          <p class="work-role">Research and Teaching Assistant</p>
+          <p>I develop optimization models for energy systems and supply chains. In the classroom, I lead tutorials and labs in engineering and management. I also mentor students as they turn research questions into models and Python experiments.</p>
+          <a class="text-link" href="#teaching">Teaching and mentoring <svg class="icon right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+        </div>
+      </article>
+      <article class="work-row" id="iust">
+        <a href="/files/20220504_135835.jpg" class="work-image" aria-label="Enlarge photograph of Iran University of Science and Technology">
+          <img width="4000" height="2784" src="/files/20220504_135835.jpg" loading="lazy" decoding="async" alt="Mohammad outside the School of Industrial Engineering at Iran University of Science and Technology.">
+          <svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6-6 6m-4 10H4v-6m0 6 6-6"/></svg>
+        </a>
+        <div>
+          <p class="overline">2021–2022 <span>Tehran, Iran</span></p>
+          <h2>Iran University of Science and Technology</h2>
+          <p class="work-role">Graduate Researcher</p>
+          <p>During my master’s in industrial engineering, I studied how neighbours can trade electricity and share battery storage when neither demand nor renewable generation is certain.</p>
+          <a class="text-link" href="/phd/#masters">Master’s thesis <svg class="icon right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+        </div>
+      </article>
+      <article class="work-row" id="industry">
+        <a href="/files/IMG-20210131-WA0018.jpg" class="work-image" aria-label="Enlarge photograph of Daily Market">
+          <img width="1080" height="692" src="/files/IMG-20210131-WA0018.jpg" loading="lazy" decoding="async" alt="Mohammad and his Daily Market colleagues gathered for a team celebration.">
+          <svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6-6 6m-4 10H4v-6m0 6 6-6"/></svg>
+        </a>
+        <div>
+          <p class="overline">2020–2021 <span>Tehran, Iran</span></p>
+          <h2>Daily Market</h2>
+          <p class="work-role">Supply Chain Planner</p>
+          <p>I analysed sales across a network of stores, tracked inventory and planned replenishment orders to keep products on the shelves.</p>
+          
+        </div>
+      </article>
+      <article class="work-row" id="modiseh">
+        <a href="/files/IMG-20201120-WA0007.jpg" class="work-image" aria-label="Enlarge photograph of Modiseh">
+          <img width="893" height="543" src="/files/IMG-20201120-WA0007.jpg" loading="lazy" decoding="async" alt="Mohammad at his desk in the Modiseh logistics office, with a city map behind him.">
+          <svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6-6 6m-4 10H4v-6m0 6 6-6"/></svg>
+        </a>
+        <div>
+          <p class="overline">2020 <span>Tehran, Iran</span></p>
+          <h2>Modiseh</h2>
+          <p class="work-role">Logistics Expert</p>
+          <p>I grouped online orders by delivery route, prepared distribution schedules and tracked how well the delivery network performed.</p>
+          
+        </div>
+      </article>
+      <article class="work-row" id="schools">
+        <a href="/files/IMG_20180314_100848.jpg" class="work-image" aria-label="Enlarge photograph of my students and me">
+          <img width="3259" height="1939" src="/files/IMG_20180314_100848.jpg" loading="lazy" decoding="async" alt="Mohammad with his students around a classroom desk.">
+          <svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6-6 6m-4 10H4v-6m0 6 6-6"/></svg>
+        </a>
+        <div>
+          <p class="overline">2017–2019 <span>Iran</span></p>
+          <h2>Ministry of Education</h2>
+          <p class="work-role">Teacher</p>
+          <p>After completing my teacher training, I spent two years teaching in rural schools. In 2018, I began teaching online as well.</p>
+          <a class="text-link" href="https://faradars.org/courses/fvor97021-planning-and-optimizing-using-winqsb">WinQSB course <svg class="icon right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+        </div>
+      </article>
+      <article class="work-row" id="iran-khodro">
+        <a href="/files/photo_2016-08-07_078.jpg" class="work-image" aria-label="Enlarge photograph of Iran Khodro">
+          <img width="957" height="685" src="/files/photo_2016-08-07_078.jpg" loading="lazy" decoding="async" alt="Mohammad with a clipboard beside a vehicle on the Iran Khodro assembly line.">
+          <svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M14 4h6v6m0-6-6 6m-4 10H4v-6m0 6 6-6"/></svg>
+        </a>
+        <div>
+          <p class="overline">2016 <span>Iran</span></p>
+          <h2>Iran Khodro</h2>
+          <p class="work-role">Industrial Engineering Intern</p>
+          <p>At the vehicle assembly plant, I documented production tasks and wrote work instructions for experienced assembly line workers.</p>
+          
+        </div>
+      </article>
+    </section>
+    <section class="wrap block" id="awards"><h2>Awards and recognition</h2><div>      <div class="entry"><div class="when">2027</div><div><h3>Friedman Award for Scholars in Health</h3><p>Supports a planned research visit to Université de Montréal with Dr. Margarida Carvalho.</p></div></div>
       <div class="entry"><div class="when">2026</div><div><h3>UBC Public Scholars Initiative</h3><p>My project connects energy systems research with the planning decisions facing municipalities. <a class="text-link" href="https://gradstudies.ok.ubc.ca/using-operations-research-to-build-sustainable-and-resilient-systems/">UBC interview <svg class="icon up" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></p></div></div>
-      <div class="entry"><div class="when">2026</div><div><h3>Mitacs Globalink Research Award</h3><p>Supported a summer research visit to the University of Exeter, United Kingdom.</p></div></div>
+      <div class="entry"><div class="when">2026</div><div><h3>Mitacs Globalink Research Award</h3><p>Supported my <a href="#exeter">summer research visit to the University of Exeter</a> in the United Kingdom.</p></div></div>
       <div class="entry"><div class="when">2025 and 2026</div><div><h3>Thank a Prof recognition</h3><p>UBC Okanagan students recognized my contributions to their learning.</p></div></div>
       <div class="entry"><div class="when">2023–2026</div><div><h3>Graduate Research Scholarships</h3><p>UBC Okanagan, including a Graduate Entrance Scholarship in 2023.</p></div></div>
-      <div class="entry"><div class="when">2019</div><div><h3>Tuition-waiver scholarship</h3><p>Iran University of Science and Technology.</p></div></div></div></section>    <section class="wrap block" id="talks"><h2>Talks and posters</h2><div>      <div class="entry"><div class="when">June 2026</div><div><h3>Retail pricing and revenue management for first- and second-life batteries under carbon policies</h3><p>Canadian Operational Research Society Conference · Kingston, ON</p></div></div>
+      <div class="entry"><div class="when">2019</div><div><h3>Tuition-waiver scholarship</h3><p>Iran University of Science and Technology.</p></div></div></div></section>
+    <section class="wrap block" id="talks"><h2>Talks and posters</h2><div>      <div class="entry"><div class="when">June 2026</div><div><h3>Retail pricing and revenue management for first- and second-life batteries under carbon policies</h3><p>Canadian Operational Research Society Conference · Kingston, ON</p></div></div>
       <div class="entry"><div class="when">April 2026</div><div><h3>AI-informed system dynamics for Canada–U.S. supply chain decisions under geopolitical uncertainty</h3><p>Western Decision Sciences Institute Annual Conference · Vancouver, BC</p></div></div>
       <div class="entry"><div class="when">March 2025</div><div><h3>Enhancing energy management for electric vehicles through private charging pile sharing</h3><p>INFORMS Computing Society Conference · Toronto, ON</p></div></div>
       <div class="entry"><div class="when">February 2025</div><div><h3>Battery utilization through private EV charging and vehicle-to-grid services</h3><p>Battery Innovation Research Excellence Cluster · UBC Okanagan</p></div></div>
       <div class="entry"><div class="when">September 2024</div><div><h3>Geopolitical risks and resilient battery supply chains</h3><p>Battery Innovation Research Excellence Cluster · UBC Okanagan</p></div></div>
       <div class="entry"><div class="when">May 2024</div><div><h3>Strategic planning for electric vehicle charging stations in sustainable urban transportation</h3><p>Canadian Transportation Research Forum · Kelowna, BC</p></div></div>
-      <div class="entry"><div class="when">March 2024</div><div><h3>Logistics network design for carbon capture, utilization and storage</h3><p>Poster, UBC Okanagan Teach-In on Climate and Justice · Kelowna, BC</p></div></div></div></section>    <section class="wrap block" id="teaching"><h2>Teaching and mentoring</h2><div>      <div class="entry"><div class="when">2023–present</div><div><h3>Teaching assistant at UBC Okanagan</h3><p>I lead tutorials and labs, work through quantitative problems and give feedback on assignments. Courses include Operations Research (ENGR 403), Multicriteria Optimization and Design of Experiments (ENGR 589), Numerical Methods for Analysis (APSC 256) and Emerging Technologies in Business (MGMT 598).</p></div></div>
+      <div class="entry"><div class="when">March 2024</div><div><h3>Logistics network design for carbon capture, utilization and storage</h3><p>Poster, UBC Okanagan Teach-In on Climate and Justice · Kelowna, BC</p></div></div></div></section>
+    <section class="wrap block" id="teaching"><h2>Teaching and mentoring</h2><div>      <div class="entry"><div class="when">2023–present</div><div><h3>Teaching assistant at UBC Okanagan</h3><p>I lead tutorials and labs, work through quantitative problems and give feedback on assignments. Courses include Operations Research (ENGR 403), Multicriteria Optimization and Design of Experiments (ENGR 589), Numerical Methods for Analysis (APSC 256) and Emerging Technologies in Business (MGMT 598).</p></div></div>
       <div class="entry"><div class="when">2024–present</div><div><h3>Research mentor</h3><p>I work with undergraduate and graduate students on mathematical modelling, Python and computational experiments. I have also mentored high school students through the SEED program.</p></div></div>
       <div class="entry"><div class="when">2023–2025</div><div><h3>Guest lecturer at UBC Okanagan</h3><p>I taught supply chain modelling in MANF 460 and engineering economic analysis in ENGR 305.</p></div></div>
-      <div class="entry"><div class="when">2017–2019</div><div><h3>Classroom and online teaching in Iran</h3><p>I taught in rural schools and created an online course on operations research using WinQSB. <a class="text-link" href="https://faradars.org/courses/fvor97021-planning-and-optimizing-using-winqsb">FaraDars course <svg class="icon up" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></p></div></div></div></section>    <section class="wrap block" id="service"><h2>Academic service</h2><div>      <div class="entry"><div class="when">2026–2027</div><div><h3>Organizing committee coordinator, CORS 2027</h3><p>I coordinate website content, communications and logistics for the Canadian Operational Research Society’s annual conference in Kelowna.</p></div></div>
+      <div class="entry"><div class="when">2017–2019</div><div><h3>Classroom and online teaching in Iran</h3><p>Alongside my <a href="#schools">work in rural schools</a>, I created an online course on operations research using WinQSB. <a class="text-link" href="https://faradars.org/courses/fvor97021-planning-and-optimizing-using-winqsb">FaraDars course <svg class="icon up" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></p></div></div></div></section>
+    <section class="wrap block" id="service"><h2>Academic service</h2><div>      <div class="entry"><div class="when">2026–2027</div><div><h3>Organizing committee coordinator, CORS 2027</h3><p>I coordinate website content, communications and logistics for the Canadian Operational Research Society’s annual conference in Kelowna.</p></div></div>
       <div class="entry"><div class="when">2025–2026</div><div><h3>Technical program committee member</h3><p>Second International Conference on Intelligent Transportation and New Energy Technology (ITNET 2026).</p></div></div>
       <div class="entry"><div class="when">2023–present</div><div><h3>Peer reviewer</h3><p>I review manuscripts for journals including <cite>Applied Energy</cite>, <cite>Transportation Research Part E</cite>, <cite>Computers &amp; Industrial Engineering</cite> and <cite>Annals of Operations Research</cite>.</p></div></div>
-      <div class="entry"><div class="when">2024</div><div><h3>Science fair judge</h3><p>West Kootenay Science &amp; Technology Fair.</p></div></div></div></section>    <section class="wrap block" id="industry"><h2>Industry experience</h2><div>      <div class="entry"><div class="when">2020–2021</div><div><h3>Supply chain planner · Daily Market</h3><p>I analysed product sales and planned stock replenishment across a network of stores in Tehran.</p></div></div>
-      <div class="entry"><div class="when">2020</div><div><h3>Logistics specialist · Modiseh</h3><p>I scheduled deliveries by route and tracked distribution performance for an online retailer.</p></div></div></div></section>
+      <div class="entry"><div class="when">2024</div><div><h3>Science fair judge</h3><p>West Kootenay Science &amp; Technology Fair.</p></div></div></div></section>
+    <dialog id="viewer" aria-label="Work photographs">
+      <img alt="">
+      <div class="viewer-bar">
+        <p id="viewer-status" aria-live="polite"></p>
+        <button type="button" id="prev-photo" aria-label="Previous photo">←</button>
+        <button type="button" id="next-photo" aria-label="Next photo">→</button>
+        <button type="button" id="close-photo" autofocus aria-label="Close photo viewer">×</button>
+      </div>
+    </dialog>
+    <script>
+      const viewer = document.querySelector('#viewer');
+      if (typeof viewer.showModal === 'function') {
+        const photos = [...document.querySelectorAll('.work-image')];
+        const picture = viewer.querySelector('img');
+        const statusLine = document.querySelector('#viewer-status');
+        let selected = 0;
+        function displayPhoto(index) {
+          selected = (index + photos.length) % photos.length;
+          const anchor = photos[selected];
+          picture.alt = anchor.querySelector('img').alt;
+          picture.src = anchor.href;
+          const place = anchor.closest('article').querySelector('h2').textContent;
+          statusLine.textContent = (selected + 1) + ' / ' + photos.length + ' · ' + place;
+        }
+        photos.forEach((anchor, index) => {
+          anchor.setAttribute('aria-haspopup','dialog');
+          anchor.addEventListener('click', event => {
+            if (event.ctrlKey || event.shiftKey || event.metaKey || event.altKey) return;
+            event.preventDefault();
+            displayPhoto(index);
+            viewer.showModal();
+          });
+        });
+        document.querySelector('#close-photo').onclick = () => viewer.close();
+        document.querySelector('#prev-photo').onclick = () => displayPhoto(selected - 1);
+        document.querySelector('#next-photo').onclick = () => displayPhoto(selected + 1);
+        viewer.addEventListener('keydown', event => {
+          if (event.key === 'ArrowLeft') displayPhoto(selected - 1);
+          if (event.key === 'ArrowRight') displayPhoto(selected + 1);
+        });
+        viewer.addEventListener('click', event => {
+          if (event.target !== viewer) return;
+          const rect = viewer.getBoundingClientRect();
+          if (event.clientX < rect.left || event.clientX > rect.right ||
+              event.clientY < rect.top || event.clientY > rect.bottom) viewer.close();
+        });
+      }
+    </script>
   </main>
   <footer>
     <div class="wrap foot">
