@@ -55,7 +55,7 @@ p+p { margin-top:1em }
 .hero { overflow:clip }
 .bio { display:grid; grid-template-columns:1.4fr 1fr; gap:7%; align-items:center; padding-block:clamp(50px,5.15vw,76px) }
 .bio-copy { position:relative; z-index:1 }
-.bio h1 { font-size:clamp(3.6rem,6.15vw,5.3rem); line-height:1; letter-spacing:-.052em; margin-left:-.045em }
+.bio h1 { font-size:clamp(3.6rem,6.15vw,4.8rem); line-height:1; letter-spacing:-.052em; margin-left:-.045em }
 .bio .lead { max-width:52ch }
 .profiles { flex-wrap:wrap; gap:9px 25px; margin-top:25px }
 .profiles a { font-weight:600; font-size:.95rem; gap:7px; padding-block:5px }
@@ -161,7 +161,7 @@ footer { background:var(--ink); color:#c6d6d5 }
   .cv-nav svg { width:15px }
   .bio,.tiles,.split,.research,.block,.entry,.paper { grid-template-columns:1fr }
   .bio { padding:36px 0; gap:28px }
-  .bio h1 { font-size:clamp(2.7rem,11.75vw,4rem) }
+  .bio h1 { font-size:clamp(2.2rem,11.55vw,4rem) }
   .eyebrow { letter-spacing:.11em; gap:9px; margin-bottom:13px }
   .eyebrow:before { width:21px }
   .lead { margin-top:16px; font-size:1.08rem; line-height:1.57 }
