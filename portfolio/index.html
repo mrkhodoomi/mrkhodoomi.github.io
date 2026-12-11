@@ -21,14 +21,11 @@
     .intro { padding:44px 0 36px }
     .intro .jumps { margin-top:19px }
     .work-row { display:grid; grid-template-columns:35% 1fr; gap:6%; align-items:center; padding:38px 0; border-top:1px solid var(--line) }
-    .work-row:first-child { grid-template-columns:47% 1fr; gap:5%; background:var(--wash); border:0; border-radius:10px; padding:clamp(22px,2.55vw,34px); margin-bottom:8px }
-    .work-row:nth-child(2) { border:0 }
-    .work-row:last-child { padding-bottom:54px }
+    #experience { padding-bottom:16px }
     .work-row .overline { display:flex; flex-wrap:wrap; gap:3px 13px; color:var(--accent); margin-bottom:12px; letter-spacing:.09em; font-size:.76rem; font-variant-numeric:tabular-nums }
     .work-row .overline span { font-weight:500; text-transform:none; letter-spacing:0; color:var(--muted); font-size:.88rem; line-height:1.32 }
     .work-row .overline span::before { content:""; display:inline-block; width:5px; height:5px; margin:0 11px .18em 0; border-radius:50%; background:var(--clay) }
     .work-row h2 { font-size:clamp(1.9rem,2.8vw,2.42rem); line-height:1.14 }
-    .work-row:first-child h2 { font-size:clamp(2.2rem,3.5vw,2.95rem) }
     .work-row .work-role { font-size:1.08rem; font-weight:600; color:var(--accent); margin:6px 0 12px; line-height:1.4 }
     .work-role+p { margin:0; max-width:61ch }
     .work-row .text-link { margin-top:16px }
@@ -46,16 +43,15 @@
     #viewer button:focus-visible { outline-color:white; outline-offset:2px }
     #viewer-status { margin-right:auto; font-size:.98rem; line-height:1.35; padding-right:8px; max-width:45ch }
     @media(max-width:900px) {
-      .work-row,.work-row:first-child { grid-template-columns:41% 1fr; gap:4% }
+      .work-row { grid-template-columns:41% 1fr; gap:4% }
       .work-row p { font-size:1rem }
     }
     @media(max-width:760px) {
       .intro { padding:30px 0 25px }
       .intro .jumps { gap:7px 16px }
       .intro .jumps a { font-size:.89rem }
-      .work-row,.work-row:first-child { grid-template-columns:1fr; gap:19px; padding:28px 0 }
-      .work-row:first-child { padding:17px 17px 23px; margin:0 }
-      .work-row h2,.work-row:first-child h2 { font-size:1.95rem }
+      .work-row { grid-template-columns:1fr; gap:19px; padding:28px 0 }
+      .work-row h2 { font-size:1.95rem }
       .work-row .overline { margin-bottom:9px; font-size:.71rem; gap:3px 9px }
       .work-row .overline span { font-size:.81rem }
       .work-row .work-role { margin-bottom:9px; font-size:1.03rem }
